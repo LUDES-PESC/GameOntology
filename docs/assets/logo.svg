@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 96" width="940" height="192" role="img" aria-label="GameOntology">
+  <title>GameOntology</title>
+  <g transform="translate(8, 12)"><rect x="4" y="6" width="64" height="60" rx="10" fill="#2E1065"/><circle cx="36" cy="21" r="7" fill="#EC4899"/><circle cx="19" cy="48" r="7" fill="#A78BFA"/><circle cx="53" cy="48" r="7" fill="#38BDF8"/><path d="M36 28 L19 41 M36 28 L53 41 M26 48 H46" stroke="#FFF" stroke-width="2.5"/></g>
+  <text x="98" y="58" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.0">
+    <tspan fill="#2E1065">Game</tspan><tspan fill="#EC4899">Ontology</tspan>
+  </text>
+  <text x="100" y="80" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#5A6B7C">OWL ONTOLOGY OF GAME MECHANICS · LUDES/PESC</text>
+</svg>
