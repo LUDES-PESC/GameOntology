@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img"><rect x="4" y="6" width="64" height="60" rx="10" fill="#2E1065"/><circle cx="36" cy="21" r="7" fill="#EC4899"/><circle cx="19" cy="48" r="7" fill="#A78BFA"/><circle cx="53" cy="48" r="7" fill="#38BDF8"/><path d="M36 28 L19 41 M36 28 L53 41 M26 48 H46" stroke="#FFF" stroke-width="2.5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img">
+          <line x1="36" y1="16" x2="16" y2="44" stroke="#94A3B8" stroke-width="2.8"/>
+          <line x1="36" y1="16" x2="56" y2="32" stroke="#94A3B8" stroke-width="2.8"/>
+          <line x1="16" y1="44" x2="46" y2="56" stroke="#94A3B8" stroke-width="2.8"/>
+          <line x1="56" y1="32" x2="46" y2="56" stroke="#94A3B8" stroke-width="2.8"/>
+          <line x1="16" y1="44" x2="56" y2="32" stroke="#CBD5E1" stroke-width="2"/>
+          <circle cx="36" cy="16" r="9.5" fill="#EC4899"/>
+          <circle cx="16" cy="44" r="8.5" fill="#7C3AED"/>
+          <circle cx="56" cy="32" r="8" fill="#0EA5E9"/>
+          <circle cx="46" cy="56" r="7.5" fill="#F59E0B"/>
+          <circle cx="36" cy="16" r="3" fill="#FFF"/>
+        </svg>
